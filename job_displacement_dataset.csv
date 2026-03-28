@@ -1,0 +1,727 @@
+job_title,industry_sector,task_type,education_level,experience_years,annual_salary_usd,routine_task_ratio,social_interaction,cognitive_complexity,physical_dexterity,creativity_index,risk_label
+HR Coordinator,Human Resources,Routine,Bachelor,7.1,41972,0.662,0.725,0.324,0.104,0.187,High
+Nurse,Healthcare,Non-Routine,Bachelor,11.0,70263,0.26,0.845,0.712,0.752,0.458,Low
+Radiologist,Healthcare,Non-Routine,PhD,18.4,148218,0.229,0.57,0.833,0.232,0.593,Low
+Mechanical Engineer,Engineering,Non-Routine,Bachelor,7.6,59808,0.191,0.487,0.88,0.494,0.713,Low
+Medical Lab Technician,Healthcare,Routine,Bachelor,9.1,34694,0.742,0.329,0.514,0.469,0.14,High
+IT Support Technician,Information Technology,Routine,High School,0.0,28008,0.673,0.46,0.395,0.248,0.172,Medium
+Content Writer,Creative Arts,Non-Routine,Bachelor,10.8,73324,0.133,0.321,0.804,0.07,0.892,Low
+Pharmacist,Healthcare,Non-Routine,Master,10.1,85907,0.407,0.706,0.728,0.346,0.367,Medium
+E-commerce Manager,Retail,Non-Routine,Bachelor,6.9,49358,0.201,0.48,0.762,0.119,0.552,Low
+Machine Operator,Manufacturing,Routine,High School,6.4,17282,0.943,0.237,0.055,0.866,0.054,High
+Teacher,Education,Non-Routine,Master,11.9,78288,0.189,0.91,0.761,0.354,0.683,Low
+Civil Engineer,Engineering,Non-Routine,Bachelor,5.7,97951,0.167,0.629,0.862,0.41,0.619,Low
+Loan Officer,Finance,Routine,Bachelor,3.7,50952,0.675,0.614,0.523,0.068,0.173,High
+Nurse,Healthcare,Non-Routine,Bachelor,4.9,65565,0.275,0.864,0.808,0.76,0.511,Low
+Legal Secretary,Legal,Routine,High School,0.7,18007,0.916,0.319,0.255,0.201,0.101,High
+Cashier,Retail,Routine,High School,3.4,29331,0.977,0.536,0.22,0.309,0.0,High
+Cashier,Retail,Routine,High School,1.2,19792,1.0,0.461,0.016,0.176,0.0,High
+Network Administrator,Information Technology,Non-Routine,Bachelor,2.3,77042,0.272,0.341,0.772,0.183,0.573,Low
+Pharmacist,Healthcare,Non-Routine,Master,16.8,88419,0.409,0.736,0.806,0.35,0.426,Low
+Graphic Designer,Creative Arts,Non-Routine,Bachelor,4.2,61588,0.5146743124231041,0.471,0.658,0.324,0.922,Medium
+Hospital Admin,Healthcare,Routine,Bachelor,7.1,44658,0.684,0.475,0.415,0.031,0.068,High
+Graphic Designer,Creative Arts,Non-Routine,Bachelor,3.3,59101,0.098,0.473,0.664,0.305,0.937,Low
+Data Scientist,Information Technology,Non-Routine,Master,15.3,67183,0.109,0.584,0.921,0.072,0.759,Low
+Paralegal,Legal,Routine,Bachelor,6.7,29832,0.641,0.456,0.436,0.136,0.172,High
+Assembly Line Worker,Manufacturing,Routine,High School,3.8,23799,0.932,0.216,0.167,0.806,0.036,High
+HR Coordinator,Human Resources,Routine,Bachelor,2.8,48297,0.659,0.728,0.241,0.055,0.18,Medium
+Investment Banker,Finance,Non-Routine,Master,5.8,70427,0.4524406144636089,0.78,0.953,0.13,0.815,Medium
+Mechanical Engineer,Engineering,Non-Routine,Bachelor,6.5,69242,0.298,0.439,0.925,0.477,0.695,Low
+Photographer,Creative Arts,Non-Routine,Bachelor,2.7,76998,0.135,0.509,0.582,0.359,0.904,Low
+Librarian,Education,Routine,Bachelor,6.7,40190,0.602,0.42,0.41,0.162,0.129,High
+Medical Lab Technician,Healthcare,Routine,Bachelor,1.3,42487,0.763,0.255,0.48,0.45,0.183,High
+School Counselor,Education,Non-Routine,Master,12.9,99281,0.105,0.975,0.634,0.292,0.659,Low
+Warehouse Worker,Manufacturing,Routine,High School,6.9,19894,0.921,0.223,0.102,0.928,0.0,High
+Hospital Admin,Healthcare,Routine,Bachelor,10.9,44890,0.673,0.666,0.31,0.204,0.116,Medium
+SEO Specialist,Marketing,Non-Routine,Bachelor,4.4,85789,0.6123539576180275,0.341,0.598,0.087,0.636,Medium
+Retail Sales Associate,Retail,Routine,High School,5.0,26160,0.669,0.676,0.254,0.303,0.046,High
+CNC Operator,Manufacturing,Routine,High School,7.1,28567,0.91,0.203,0.143,0.724,0.004,High
+Quality Inspector,Manufacturing,Routine,High School,0.9,34879,0.857,0.196,0.24,0.573,0.19,High
+Teaching Assistant,Education,Routine,Bachelor,8.9,36692,0.592,0.727,0.442,0.261,0.253,High
+Delivery Driver,Transportation,Routine,High School,3.0,23823,1.0,0.332,0.125,0.31,0.023,High
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,10.4,52428,0.435,0.648,0.561,0.133,0.208,Medium
+Delivery Driver,Transportation,Routine,High School,5.6,18873,0.838,0.328,0.131,0.365,0.079,High
+Payroll Clerk,Finance,Routine,High School,2.1,22904,0.901,0.194,0.18,0.041,0.03,High
+Data Scientist,Information Technology,Non-Routine,Master,5.1,128941,0.6193322284476612,0.589,0.858,0.067,0.746,Medium
+Network Administrator,Information Technology,Non-Routine,Bachelor,8.2,77161,0.306,0.499,0.673,0.183,0.517,Low
+Quality Inspector,Manufacturing,Routine,High School,5.4,18899,0.534107155733015,0.223,0.196,0.471,0.098,Medium
+Printing Operator,Media,Routine,High School,3.3,31012,0.781,0.202,0.295,0.453,0.008,High
+Radiologist,Healthcare,Non-Routine,PhD,8.5,102393,0.178,0.506,0.882,0.2,0.581,Low
+Doctor,Healthcare,Non-Routine,PhD,10.5,159321,0.132,0.928,0.954,0.59,0.792,Low
+Graphic Designer,Creative Arts,Non-Routine,Bachelor,12.1,64082,0.149,0.489,0.698,0.334,0.894,Low
+Store Manager,Retail,Non-Routine,Bachelor,4.3,72346,0.308,0.725,0.595,0.196,0.427,Low
+Investment Banker,Finance,Non-Routine,Master,13.9,96370,0.218,0.817,0.886,0.039,0.644,Low
+Cashier,Retail,Routine,High School,0.5,29173,1.0,0.461,0.084,0.241,0.0,High
+Paralegal,Legal,Routine,Bachelor,7.8,36317,0.781,0.384,0.466,0.03,0.179,High
+HR Coordinator,Human Resources,Routine,Bachelor,7.8,33517,0.549,0.558,0.341,0.106,0.139,Medium
+Editor,Media,Non-Routine,Bachelor,11.3,84297,0.119,0.372,0.745,0.122,0.839,Low
+Pilot,Transportation,Non-Routine,Bachelor,11.1,66346,0.441,0.495,0.92,0.463,0.509,Medium
+Network Administrator,Information Technology,Non-Routine,Bachelor,10.1,83093,0.38,0.443,0.738,0.214,0.505,Low
+Marketing Manager,Marketing,Non-Routine,Master,13.6,88786,0.178,0.722,0.759,0.107,0.818,Low
+Machine Operator,Manufacturing,Routine,High School,1.3,33242,0.995,0.223,0.209,0.741,0.133,High
+Legal Lawyer,Legal,Non-Routine,PhD,13.5,132729,0.045,0.929,0.953,0.101,0.699,Low
+Quality Inspector,Manufacturing,Routine,High School,2.8,30166,0.879,0.225,0.353,0.44,0.0,High
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,5.7,52654,0.428,0.533,0.624,0.123,0.354,Low
+Librarian,Education,Routine,Bachelor,8.2,38326,0.64,0.456,0.331,0.246,0.295,High
+Graphic Designer,Creative Arts,Non-Routine,Bachelor,8.2,79781,0.12,0.451,0.631,0.269,0.993,Low
+Pilot,Transportation,Non-Routine,Bachelor,9.7,62982,0.382,0.658,0.844,0.512,0.396,Low
+E-commerce Manager,Retail,Non-Routine,Bachelor,11.1,61326,0.249,0.463,0.579,0.144,0.637,Low
+Social Media Manager,Marketing,Non-Routine,Bachelor,10.8,68349,0.263,0.649,0.683,0.151,0.658,Low
+Legal Lawyer,Legal,Non-Routine,PhD,12.3,111967,0.088,0.796,0.981,0.109,0.633,Low
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,10.3,53243,0.349,0.568,0.539,0.202,0.262,Low
+Data Scientist,Information Technology,Non-Routine,Master,4.7,88157,0.126,0.644,0.913,0.11,0.843,Low
+Drafter,Engineering,Routine,Bachelor,10.6,44836,0.671,0.274,0.365,0.148,0.233,Medium
+Network Administrator,Information Technology,Non-Routine,Bachelor,8.8,52336,0.402,0.363,0.633,0.181,0.522,Medium
+Hospital Admin,Healthcare,Routine,Bachelor,10.9,44890,0.673,0.666,0.31,0.204,0.116,High
+Bank Teller,Finance,Routine,High School,0.0,23662,0.903,0.626,0.196,0.224,0.053,High
+Librarian,Education,Routine,Bachelor,12.7,30317,0.48976848081776103,0.447,0.406,0.151,0.16,Medium
+Accountant,Finance,Routine,Bachelor,8.3,39140,0.744,0.291,0.515,0.097,0.211,High
+IT Support Technician,Information Technology,Routine,High School,3.5,22740,0.657,0.471,0.429,0.383,0.22,Medium
+Editor,Media,Non-Routine,Bachelor,5.4,67130,0.2,0.47,0.836,0.121,0.819,Low
+Hospital Admin,Healthcare,Routine,Bachelor,8.5,34594,0.741,0.625,0.353,0.158,0.219,High
+Delivery Driver,Transportation,Routine,High School,4.3,28366,0.872,0.324,0.0,0.527,0.077,High
+Financial Analyst,Finance,Non-Routine,Master,6.2,103249,0.255,0.457,0.856,0.041,0.682,Low
+Pilot,Transportation,Non-Routine,Bachelor,2.1,97054,0.225,0.553,0.85,0.481,0.513,Low
+Paralegal,Legal,Routine,Bachelor,2.7,37647,0.635,0.32,0.368,0.137,0.14,High
+Teaching Assistant,Education,Routine,Bachelor,1.5,42554,0.6443564165441922,0.709,0.415,0.141,0.253,Medium
+Video Editor,Creative Arts,Non-Routine,Bachelor,5.4,69190,0.236,0.388,0.773,0.133,0.885,Low
+Cashier,Retail,Routine,High School,7.9,19312,0.838,0.47,0.111,0.26,0.005,High
+Teaching Assistant,Education,Routine,Bachelor,9.1,42089,0.669,0.692,0.406,0.191,0.201,Medium
+Accountant,Finance,Routine,Bachelor,10.5,27639,0.843,0.239,0.573,0.101,0.12,High
+Teacher,Education,Non-Routine,Master,8.0,81407,0.183,0.947,0.814,0.244,0.872,Low
+SEO Specialist,Marketing,Non-Routine,Bachelor,9.4,74948,0.17,0.41,0.722,0.12,0.662,Low
+Investment Banker,Finance,Non-Routine,Master,15.3,74160,0.2,0.802,0.877,0.131,0.647,Low
+Editor,Media,Non-Routine,Bachelor,6.2,55259,0.166,0.32,0.822,0.099,0.828,Low
+Taxi Driver,Transportation,Routine,High School,1.1,37747,0.959,0.495,0.114,0.33,0.059,High
+Machine Learning Eng,Information Technology,Non-Routine,Master,5.4,88712,0.13,0.436,1.0,0.0,0.935,Low
+Network Administrator,Information Technology,Non-Routine,Bachelor,6.8,67237,0.335,0.397,0.831,0.144,0.573,Low
+Drafter,Engineering,Routine,Bachelor,7.2,36367,0.741,0.15,0.421,0.157,0.205,High
+Customer Svc Rep,Retail,Routine,High School,7.0,27245,0.762,0.852,0.283,0.176,0.069,High
+Paralegal,Legal,Routine,Bachelor,5.7,39716,0.688,0.386,0.265,0.097,0.138,High
+Retail Sales Associate,Retail,Routine,High School,6.0,39276,0.667,0.753,0.191,0.339,0.122,Medium
+E-commerce Manager,Retail,Non-Routine,Bachelor,11.3,66824,0.272,0.545,0.582,0.05,0.631,Low
+Pharmacist,Healthcare,Non-Routine,Master,5.9,123701,0.447,0.609,0.77,0.319,0.429,Medium
+Bank Teller,Finance,Routine,High School,1.2,29919,0.858,0.629,0.111,0.182,0.065,High
+Data Scientist,Information Technology,Non-Routine,Master,9.5,99141,0.147,0.62,0.913,0.164,0.679,Low
+Teacher,Education,Non-Routine,Master,10.9,95812,0.152,0.953,0.775,0.231,0.766,Low
+Mechanical Engineer,Engineering,Non-Routine,Bachelor,6.8,52531,0.174,0.395,1.0,0.508,0.72,Low
+Radiologist,Healthcare,Non-Routine,PhD,3.6,114839,0.23,0.577,0.961,0.289,0.675,Low
+Paralegal,Legal,Routine,Bachelor,4.3,39452,0.665,0.364,0.445,0.085,0.212,Medium
+IT Support Technician,Information Technology,Routine,High School,2.9,26760,0.653,0.511,0.349,0.355,0.253,Medium
+Animator,Creative Arts,Non-Routine,Bachelor,6.2,90866,0.163,0.339,0.738,0.134,0.976,Low
+Network Administrator,Information Technology,Non-Routine,Bachelor,4.6,57920,0.281,0.48,0.741,0.255,0.477,Low
+Delivery Driver,Transportation,Routine,High School,7.8,23772,0.851,0.294,0.103,0.455,0.0,High
+Recruiter,Human Resources,Non-Routine,Bachelor,6.5,73179,0.5529315173147024,0.98,0.634,0.059,0.398,Medium
+News Anchor,Media,Non-Routine,Bachelor,7.8,59732,0.4578853622737012,0.839,0.626,0.357,0.717,Medium
+Marketing Manager,Marketing,Non-Routine,Master,7.7,110178,0.097,0.741,0.739,0.11,0.702,Low
+Store Manager,Retail,Non-Routine,Bachelor,6.1,56455,0.461,0.792,0.615,0.124,0.474,Low
+Graphic Designer,Creative Arts,Non-Routine,Bachelor,11.0,98465,0.127,0.554,0.682,0.258,0.898,Low
+Teaching Assistant,Education,Routine,Bachelor,1.5,42554,0.568,0.709,0.415,0.141,0.253,High
+Librarian,Education,Routine,Bachelor,6.3,40268,0.593,0.514,0.296,0.195,0.201,High
+Nurse,Healthcare,Non-Routine,Bachelor,7.5,99498,0.234,0.853,0.712,0.66,0.574,Low
+Loan Officer,Finance,Routine,Bachelor,4.9,34045,0.744,0.677,0.376,0.044,0.207,High
+Pharmacist,Healthcare,Non-Routine,Master,16.2,115216,0.5800651372693874,0.743,0.729,0.242,0.258,Medium
+School Counselor,Education,Non-Routine,Master,8.2,117289,0.148,0.869,0.689,0.188,0.631,Low
+Accountant,Finance,Routine,Bachelor,11.2,39076,0.795,0.296,0.481,0.087,0.23,High
+Data Entry Operator,Information Technology,Routine,High School,4.9,16654,0.967,0.122,0.105,0.187,0.084,High
+SEO Specialist,Marketing,Non-Routine,Bachelor,4.4,85789,0.212,0.341,0.598,0.087,0.636,Low
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,5.9,46768,0.472,0.537,0.641,0.186,0.286,Medium
+Machine Learning Eng,Information Technology,Non-Routine,Master,11.5,124116,0.112,0.515,0.914,0.193,0.874,Low
+Professor,Education,Non-Routine,PhD,16.2,108270,0.062,0.852,0.984,0.19,0.954,Low
+Store Manager,Retail,Non-Routine,Bachelor,8.0,84532,0.356,0.827,0.602,0.202,0.365,Low
+HR Manager,Human Resources,Non-Routine,Master,11.3,77605,0.176,0.979,0.639,0.027,0.511,Low
+Assembly Line Worker,Manufacturing,Routine,High School,8.4,32514,0.915,0.159,0.07,0.874,0.0,High
+Accountant,Finance,Routine,Bachelor,4.0,41667,0.753,0.274,0.447,0.097,0.198,High
+Retail Sales Associate,Retail,Routine,High School,5.5,24851,0.741,0.659,0.241,0.354,0.0,High
+Customer Svc Rep,Retail,Routine,High School,6.8,33349,0.855,0.82,0.188,0.234,0.195,High
+Nurse,Healthcare,Non-Routine,Bachelor,10.0,81209,0.249,0.866,0.71,0.738,0.419,Low
+Legal Lawyer,Legal,Non-Routine,PhD,13.5,132729,0.5642946050410022,0.929,0.953,0.101,0.699,Medium
+Data Entry Operator,Information Technology,Routine,High School,3.9,24986,0.938,0.202,0.055,0.259,0.083,High
+Graphic Designer,Creative Arts,Non-Routine,Bachelor,4.9,49121,0.05,0.372,0.69,0.421,0.989,Low
+Graphic Designer,Creative Arts,Non-Routine,Bachelor,2.9,74970,0.147,0.51,0.797,0.351,0.917,Low
+Cashier,Retail,Routine,High School,7.0,32537,1.0,0.47,0.191,0.234,0.006,High
+Data Entry Operator,Information Technology,Routine,High School,1.9,24816,0.931,0.286,0.08,0.211,0.097,High
+Photographer,Creative Arts,Non-Routine,Bachelor,6.2,58748,0.153,0.498,0.634,0.401,0.901,Low
+Librarian,Education,Routine,Bachelor,12.7,30317,0.574,0.447,0.406,0.151,0.16,High
+Payroll Clerk,Finance,Routine,High School,6.0,17913,0.972,0.256,0.145,0.079,0.0,High
+Civil Engineer,Engineering,Non-Routine,Bachelor,9.2,55981,0.216,0.688,0.901,0.511,0.735,Low
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,5.7,52654,0.428,0.533,0.624,0.123,0.354,Medium
+Retail Sales Associate,Retail,Routine,High School,5.3,35619,0.814,0.765,0.227,0.342,0.126,High
+Civil Engineer,Engineering,Non-Routine,Bachelor,0.5,88704,0.167,0.615,0.891,0.388,0.594,Low
+Radiologist,Healthcare,Non-Routine,PhD,17.9,136475,0.15,0.462,0.827,0.275,0.649,Low
+Customer Svc Rep,Retail,Routine,High School,5.1,21367,0.838,0.84,0.155,0.27,0.03,High
+News Anchor,Media,Non-Routine,Bachelor,6.8,68793,0.057,0.839,0.666,0.284,0.661,Low
+Nurse,Healthcare,Non-Routine,Bachelor,10.5,52524,0.236,0.815,0.695,0.651,0.445,Low
+School Counselor,Education,Non-Routine,Master,14.5,117924,0.154,1.0,0.654,0.212,0.649,Low
+HR Manager,Human Resources,Non-Routine,Master,7.2,123764,0.12,0.987,0.769,0.035,0.534,Low
+News Anchor,Media,Non-Routine,Bachelor,1.6,91152,0.159,0.733,0.679,0.307,0.677,Low
+Taxi Driver,Transportation,Routine,High School,7.3,37289,0.845,0.484,0.08,0.227,0.065,High
+Data Entry Clerk,Marketing,Routine,High School,0.8,33113,0.927,0.234,0.066,0.086,0.049,High
+Data Entry Operator,Information Technology,Routine,High School,6.7,32528,0.899,0.159,0.037,0.188,0.073,High
+Software Developer,Information Technology,Non-Routine,Bachelor,7.3,68634,0.173,0.506,0.792,0.119,0.72,Low
+Paralegal,Legal,Routine,Bachelor,3.8,29697,0.769,0.289,0.477,0.029,0.137,High
+Delivery Driver,Transportation,Routine,High School,3.3,15000,0.932,0.249,0.193,0.461,0.079,High
+Video Editor,Creative Arts,Non-Routine,Bachelor,5.7,79761,0.212,0.323,0.69,0.215,0.859,Low
+Legal Secretary,Legal,Routine,High School,6.1,15000,0.861,0.276,0.28,0.101,0.0,High
+Cashier,Retail,Routine,High School,2.6,25985,1.0,0.536,0.15,0.162,0.0,High
+Civil Engineer,Engineering,Non-Routine,Bachelor,6.4,65851,0.089,0.668,0.846,0.563,0.747,Low
+Radiologist,Healthcare,Non-Routine,PhD,16.0,123436,0.183,0.419,0.887,0.283,0.648,Low
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,7.8,59782,0.405,0.576,0.511,0.088,0.311,Low
+Social Media Manager,Marketing,Non-Routine,Bachelor,3.4,75256,0.234,0.704,0.619,0.122,0.802,Low
+Teacher,Education,Non-Routine,Master,7.5,84053,0.122,0.848,0.802,0.288,0.666,Low
+Nurse,Healthcare,Non-Routine,Bachelor,4.7,63268,0.271,0.823,0.673,0.719,0.542,Low
+News Anchor,Media,Non-Routine,Bachelor,7.3,50915,0.134,0.892,0.741,0.324,0.718,Low
+HR Coordinator,Human Resources,Routine,Bachelor,3.4,43828,0.631,0.736,0.322,0.082,0.208,Medium
+Bank Teller,Finance,Routine,High School,2.9,35155,0.925,0.637,0.233,0.259,0.059,High
+Pharmacist,Healthcare,Non-Routine,Master,5.8,95112,0.343,0.674,0.732,0.246,0.299,Low
+Hospital Admin,Healthcare,Routine,Bachelor,7.5,26276,0.643,0.631,0.331,0.06,0.195,Medium
+News Anchor,Media,Non-Routine,Bachelor,6.9,62252,0.121,0.844,0.7,0.32,0.652,Low
+Delivery Driver,Transportation,Routine,High School,1.6,21031,0.979,0.338,0.077,0.427,0.027,High
+Animator,Creative Arts,Non-Routine,Bachelor,8.9,51464,0.187,0.315,0.865,0.278,0.952,Low
+Warehouse Worker,Manufacturing,Routine,High School,4.1,32486,0.97,0.172,0.09,0.816,0.01,High
+Quality Inspector,Manufacturing,Routine,High School,5.4,18899,0.818,0.223,0.196,0.471,0.098,High
+Accountant,Finance,Routine,Bachelor,8.9,49654,0.842,0.323,0.496,0.017,0.171,High
+Journalist,Media,Non-Routine,Bachelor,2.5,93550,0.084,0.761,0.807,0.416,0.87,Low
+Network Administrator,Information Technology,Non-Routine,Bachelor,10.0,47488,0.369,0.478,0.697,0.172,0.594,Low
+Machine Operator,Manufacturing,Routine,High School,3.1,32575,0.952,0.166,0.161,0.713,0.023,High
+Truck Driver,Transportation,Routine,High School,2.2,23598,0.875,0.188,0.256,0.509,0.013,High
+Animator,Creative Arts,Non-Routine,Bachelor,8.1,84717,0.14,0.256,0.759,0.189,0.968,Low
+Payroll Clerk,Finance,Routine,High School,1.7,23223,0.875,0.242,0.182,0.0,0.031,High
+Assembly Line Worker,Manufacturing,Routine,High School,4.0,26272,1.0,0.2,0.142,0.904,0.025,High
+Editor,Media,Non-Routine,Bachelor,9.2,91795,0.166,0.331,0.79,0.153,0.797,Low
+Accountant,Finance,Routine,Bachelor,8.5,38099,0.775,0.346,0.516,0.074,0.176,High
+Retail Sales Associate,Retail,Routine,High School,4.1,21367,0.741,0.76,0.251,0.346,0.077,High
+Retail Sales Associate,Retail,Routine,High School,5.9,31846,0.676,0.572,0.247,0.232,0.089,High
+Marketing Manager,Marketing,Non-Routine,Master,6.6,126374,0.154,0.685,0.805,0.001,0.789,Low
+IT Support Technician,Information Technology,Routine,High School,0.6,33394,0.734,0.519,0.35,0.312,0.141,High
+Assembly Line Worker,Manufacturing,Routine,High School,2.9,22054,0.978,0.195,0.079,0.853,0.06,High
+Assembly Line Worker,Manufacturing,Routine,High School,7.4,25852,0.896,0.213,0.144,0.904,0.083,High
+Machine Operator,Manufacturing,Routine,High School,2.9,24278,0.884,0.224,0.177,0.827,0.037,High
+Taxi Driver,Transportation,Routine,High School,3.6,20886,0.963,0.477,0.07,0.323,0.0,High
+News Anchor,Media,Non-Routine,Bachelor,8.5,55471,0.13,0.836,0.814,0.269,0.623,Low
+HR Coordinator,Human Resources,Routine,Bachelor,9.2,40448,0.63,0.649,0.249,0.081,0.182,Medium
+Legal Lawyer,Legal,Non-Routine,PhD,18.3,109966,0.159,0.818,0.945,0.122,0.621,Low
+News Anchor,Media,Non-Routine,Bachelor,10.1,83905,0.091,0.822,0.804,0.249,0.682,Low
+IT Support Technician,Information Technology,Routine,High School,5.8,39874,0.738,0.47,0.418,0.316,0.106,High
+Legal Lawyer,Legal,Non-Routine,PhD,11.5,138480,0.063,0.891,0.989,0.128,0.712,Low
+Professor,Education,Non-Routine,PhD,18.6,104369,0.001,0.887,0.896,0.212,1.0,Low
+Loan Officer,Finance,Routine,Bachelor,1.6,45084,0.65,0.542,0.475,0.144,0.189,Medium
+School Counselor,Education,Non-Routine,Master,4.2,98262,0.09,0.93,0.716,0.183,0.595,Low
+Retail Sales Associate,Retail,Routine,High School,4.4,38469,0.689,0.672,0.194,0.247,0.1,High
+Software Developer,Information Technology,Non-Routine,Bachelor,2.7,81541,0.258,0.459,0.898,0.121,0.791,Low
+CNC Operator,Manufacturing,Routine,High School,4.3,23578,0.879,0.116,0.199,0.659,0.091,High
+Data Entry Operator,Information Technology,Routine,High School,0.6,31785,0.5289382933618945,0.173,0.115,0.125,0.114,Medium
+Animator,Creative Arts,Non-Routine,Bachelor,11.0,57957,0.106,0.386,0.713,0.222,0.974,Low
+Drafter,Engineering,Routine,Bachelor,8.8,41947,0.4849677254520825,0.171,0.345,0.242,0.246,Medium
+Paralegal,Legal,Routine,Bachelor,7.7,24176,0.662,0.452,0.37,0.145,0.235,High
+Production Manager,Manufacturing,Non-Routine,Bachelor,11.6,94919,0.29,0.663,0.691,0.323,0.475,Low
+Social Media Manager,Marketing,Non-Routine,Bachelor,2.2,59979,0.248,0.636,0.603,0.137,0.746,Low
+HR Coordinator,Human Resources,Routine,Bachelor,5.2,43404,0.591,0.715,0.332,0.121,0.141,High
+Radiologist,Healthcare,Non-Routine,PhD,10.3,109767,0.079,0.421,0.938,0.339,0.621,Low
+Machine Learning Eng,Information Technology,Non-Routine,Master,10.8,120870,0.067,0.471,0.977,0.152,0.83,Low
+HR Coordinator,Human Resources,Routine,Bachelor,2.8,48297,0.659,0.728,0.241,0.055,0.18,High
+E-commerce Manager,Retail,Non-Routine,Bachelor,9.6,58623,0.199,0.535,0.712,0.072,0.536,Low
+Legal Lawyer,Legal,Non-Routine,PhD,7.2,153635,0.049,0.732,0.874,0.156,0.669,Low
+Warehouse Worker,Manufacturing,Routine,High School,5.1,30836,0.877,0.15,0.028,0.933,0.079,High
+Marketing Manager,Marketing,Non-Routine,Master,6.2,72305,0.141,0.786,0.731,0.019,0.874,Low
+Taxi Driver,Transportation,Routine,High School,1.1,26412,0.818,0.517,0.092,0.205,0.007,High
+Cashier,Retail,Routine,High School,6.4,31512,0.954,0.571,0.12,0.157,0.1,High
+Editor,Media,Non-Routine,Bachelor,3.5,92167,0.151,0.368,0.824,0.19,0.79,Low
+Accountant,Finance,Routine,Bachelor,7.4,32254,0.815,0.332,0.553,0.118,0.157,High
+Network Administrator,Information Technology,Non-Routine,Bachelor,8.8,52336,0.402,0.363,0.633,0.181,0.522,Low
+Radiologist,Healthcare,Non-Routine,PhD,12.5,112836,0.181,0.466,0.931,0.352,0.647,Low
+Animator,Creative Arts,Non-Routine,Bachelor,8.3,69415,0.178,0.302,0.885,0.169,0.96,Low
+Teacher,Education,Non-Routine,Master,3.1,97296,0.114,0.959,0.762,0.269,0.68,Low
+Retail Sales Associate,Retail,Routine,High School,5.3,35619,0.5284302422890393,0.765,0.227,0.342,0.126,Medium
+Legal Lawyer,Legal,Non-Routine,PhD,15.9,138663,0.083,0.761,1.0,0.04,0.745,Low
+Cashier,Retail,Routine,High School,1.9,28748,1.0,0.544,0.138,0.203,0.049,High
+Network Administrator,Information Technology,Non-Routine,Bachelor,9.8,57765,0.364,0.375,0.658,0.171,0.476,Low
+Pharmacist,Healthcare,Non-Routine,Master,13.3,78557,0.375,0.674,0.692,0.355,0.376,Low
+Recruiter,Human Resources,Non-Routine,Bachelor,9.5,53058,0.218,0.966,0.671,0.07,0.307,Low
+Assembly Line Worker,Manufacturing,Routine,High School,6.9,28788,1.0,0.122,0.0,0.929,0.042,High
+Data Entry Operator,Information Technology,Routine,High School,1.3,26191,0.893,0.321,0.176,0.23,0.054,High
+News Anchor,Media,Non-Routine,Bachelor,4.2,86768,0.16,0.802,0.632,0.337,0.732,Low
+Hospital Admin,Healthcare,Routine,Bachelor,2.8,30804,0.711,0.576,0.363,0.055,0.141,High
+Teaching Assistant,Education,Routine,Bachelor,7.3,45159,0.619,0.695,0.374,0.212,0.197,High
+Doctor,Healthcare,Non-Routine,PhD,5.6,133994,0.147,0.964,0.986,0.544,0.774,Low
+Medical Lab Technician,Healthcare,Routine,Bachelor,1.7,47417,0.693,0.29,0.5,0.53,0.183,Medium
+Nurse,Healthcare,Non-Routine,Bachelor,2.2,65698,0.246,0.828,0.654,0.65,0.51,Low
+Civil Engineer,Engineering,Non-Routine,Bachelor,12.5,78860,0.199,0.55,0.899,0.486,0.716,Low
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,5.0,85517,0.33,0.571,0.652,0.124,0.158,Low
+Data Entry Clerk,Marketing,Routine,High School,7.1,17773,0.85,0.226,0.073,0.042,0.0,High
+Network Administrator,Information Technology,Non-Routine,Bachelor,5.7,57316,0.395,0.355,0.776,0.226,0.552,Low
+Loan Officer,Finance,Routine,Bachelor,4.2,40709,0.683,0.572,0.45,0.075,0.161,High
+Teaching Assistant,Education,Routine,Bachelor,5.6,32436,0.535,0.758,0.377,0.217,0.198,Medium
+Production Manager,Manufacturing,Non-Routine,Bachelor,2.4,62956,0.247,0.806,0.767,0.496,0.439,Low
+Customer Svc Rep,Retail,Routine,High School,6.4,18491,0.956,0.84,0.158,0.179,0.077,High
+Photographer,Creative Arts,Non-Routine,Bachelor,7.9,69060,0.111,0.494,0.589,0.431,0.938,Low
+Network Administrator,Information Technology,Non-Routine,Bachelor,8.4,50138,0.376,0.322,0.674,0.24,0.437,Low
+Bank Teller,Finance,Routine,High School,2.5,39625,0.889,0.63,0.122,0.21,0.055,High
+Social Media Manager,Marketing,Non-Routine,Bachelor,7.9,59844,0.253,0.614,0.668,0.035,0.599,Low
+Nurse,Healthcare,Non-Routine,Bachelor,5.6,76934,0.181,0.863,0.698,0.79,0.474,Low
+E-commerce Manager,Retail,Non-Routine,Bachelor,9.1,57677,0.165,0.444,0.762,0.092,0.573,Low
+Teaching Assistant,Education,Routine,Bachelor,0.7,40695,0.61,0.696,0.371,0.176,0.235,High
+CNC Operator,Manufacturing,Routine,High School,7.1,26526,0.865,0.022,0.244,0.696,0.041,High
+Radiologist,Healthcare,Non-Routine,PhD,11.5,156812,0.207,0.55,0.83,0.308,0.545,Low
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,2.2,55139,0.454,0.549,0.607,0.165,0.36,Low
+HR Coordinator,Human Resources,Routine,Bachelor,3.1,43400,0.723,0.722,0.348,0.088,0.187,High
+HR Manager,Human Resources,Non-Routine,Master,9.3,114794,0.15,0.796,0.626,0.031,0.569,Low
+Assembly Line Worker,Manufacturing,Routine,High School,8.4,32514,0.4766233857174957,0.159,0.07,0.874,0.0,Medium
+Radiologist,Healthcare,Non-Routine,PhD,6.8,128005,0.195,0.521,0.857,0.364,0.652,Low
+Recruiter,Human Resources,Non-Routine,Bachelor,9.3,63341,0.276,0.972,0.476,0.06,0.429,Low
+Store Manager,Retail,Non-Routine,Bachelor,6.1,56455,0.461,0.792,0.615,0.124,0.474,Medium
+Hospital Admin,Healthcare,Routine,Bachelor,11.0,34732,0.687,0.637,0.331,0.053,0.204,Medium
+Pilot,Transportation,Non-Routine,Bachelor,5.3,67338,0.29,0.512,0.957,0.461,0.578,Low
+Warehouse Worker,Manufacturing,Routine,High School,5.7,23011,0.856,0.208,0.103,0.843,0.068,High
+Accountant,Finance,Routine,Bachelor,5.5,34321,0.5192691988731922,0.231,0.526,0.193,0.171,Medium
+Graphic Designer,Creative Arts,Non-Routine,Bachelor,8.2,79781,0.5862235707929966,0.451,0.631,0.269,0.993,Medium
+Assembly Line Worker,Manufacturing,Routine,High School,3.9,23630,0.936,0.15,0.086,0.99,0.062,High
+Delivery Driver,Transportation,Routine,High School,6.1,29147,0.851,0.332,0.101,0.284,0.089,High
+Cashier,Retail,Routine,High School,0.0,27859,0.901,0.498,0.059,0.144,0.043,High
+Electrical Engineer,Engineering,Non-Routine,Bachelor,3.9,60580,0.205,0.529,0.999,0.322,0.781,Low
+SEO Specialist,Marketing,Non-Routine,Bachelor,8.2,54515,0.312,0.328,0.63,0.064,0.589,Low
+Video Editor,Creative Arts,Non-Routine,Bachelor,10.0,91107,0.221,0.365,0.697,0.228,0.854,Low
+IT Support Technician,Information Technology,Routine,High School,2.1,25282,0.659,0.496,0.417,0.314,0.241,Medium
+Paralegal,Legal,Routine,Bachelor,7.5,28884,0.694,0.355,0.363,0.162,0.205,Medium
+Librarian,Education,Routine,Bachelor,6.3,40268,0.593,0.514,0.296,0.195,0.201,Medium
+HR Manager,Human Resources,Non-Routine,Master,8.9,75848,0.273,0.948,0.808,0.062,0.544,Low
+Data Entry Operator,Information Technology,Routine,High School,1.2,21608,0.996,0.217,0.15,0.055,0.154,High
+Librarian,Education,Routine,Bachelor,8.5,34822,0.74,0.469,0.381,0.214,0.217,High
+IT Support Technician,Information Technology,Routine,High School,1.4,29162,0.631,0.42,0.339,0.308,0.155,High
+Retail Sales Associate,Retail,Routine,High School,6.6,23029,0.818,0.721,0.294,0.261,0.038,High
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,10.4,52428,0.435,0.648,0.561,0.133,0.208,Low
+Paralegal,Legal,Routine,Bachelor,5.7,39716,0.688,0.386,0.265,0.097,0.138,Medium
+Hospital Admin,Healthcare,Routine,Bachelor,1.0,26039,0.724,0.503,0.197,0.137,0.175,High
+Accountant,Finance,Routine,Bachelor,5.5,34321,0.859,0.231,0.526,0.193,0.171,High
+Animator,Creative Arts,Non-Routine,Bachelor,5.0,75863,0.133,0.233,0.837,0.19,0.952,Low
+Legal Secretary,Legal,Routine,High School,5.9,29822,0.964,0.257,0.226,0.074,0.007,High
+News Anchor,Media,Non-Routine,Bachelor,1.3,77371,0.136,0.884,0.767,0.235,0.741,Low
+Financial Analyst,Finance,Non-Routine,Master,10.6,92568,0.25,0.406,0.782,0.101,0.684,Low
+HR Manager,Human Resources,Non-Routine,Master,7.2,123764,0.488924502364153,0.987,0.769,0.035,0.534,Medium
+Loan Officer,Finance,Routine,Bachelor,0.0,32277,0.629,0.565,0.33,0.096,0.125,High
+E-commerce Manager,Retail,Non-Routine,Bachelor,5.7,69773,0.227,0.586,0.656,0.139,0.618,Low
+Warehouse Worker,Manufacturing,Routine,High School,6.6,21934,0.948,0.221,0.068,0.989,0.0,High
+Teaching Assistant,Education,Routine,Bachelor,1.5,42554,0.568,0.709,0.415,0.141,0.253,Medium
+Data Entry Operator,Information Technology,Routine,High School,0.0,28384,0.917,0.223,0.051,0.203,0.072,High
+Librarian,Education,Routine,Bachelor,8.2,38326,0.64,0.456,0.331,0.246,0.295,Medium
+Electrical Engineer,Engineering,Non-Routine,Bachelor,8.8,79076,0.541960084753864,0.558,0.871,0.342,0.743,Medium
+Data Entry Clerk,Marketing,Routine,High School,0.8,33113,0.6246645831721616,0.234,0.066,0.086,0.049,Medium
+Loan Officer,Finance,Routine,Bachelor,0.0,46243,0.632,0.645,0.429,0.125,0.202,High
+HR Manager,Human Resources,Non-Routine,Master,13.3,81462,0.207,0.96,0.659,0.118,0.48,Low
+Professor,Education,Non-Routine,PhD,8.3,95848,0.03,0.903,0.89,0.214,0.858,Low
+Drafter,Engineering,Routine,Bachelor,3.9,25257,0.784,0.244,0.4,0.274,0.204,High
+School Counselor,Education,Non-Routine,Master,8.0,100854,0.248,0.95,0.751,0.267,0.563,Low
+HR Manager,Human Resources,Non-Routine,Master,3.5,122464,0.264,0.789,0.725,0.0,0.452,Low
+Pilot,Transportation,Non-Routine,Bachelor,2.8,56798,0.315,0.563,0.914,0.442,0.433,Low
+Nurse,Healthcare,Non-Routine,Bachelor,4.7,95693,0.334,0.872,0.728,0.781,0.481,Low
+Data Entry Operator,Information Technology,Routine,High School,1.9,29994,1.0,0.158,0.072,0.193,0.092,High
+HR Manager,Human Resources,Non-Routine,Master,12.3,89905,0.239,0.854,0.697,0.0,0.449,Low
+Loan Officer,Finance,Routine,Bachelor,9.9,29123,0.68,0.634,0.415,0.059,0.214,Medium
+Data Scientist,Information Technology,Non-Routine,Master,9.2,80519,0.214,0.617,0.84,0.046,0.884,Low
+Truck Driver,Transportation,Routine,High School,2.3,19532,0.849,0.225,0.057,0.457,0.0,High
+IT Support Technician,Information Technology,Routine,High School,6.8,26128,0.65,0.472,0.405,0.275,0.122,Medium
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,8.9,65414,0.305,0.577,0.548,0.17,0.293,Low
+SEO Specialist,Marketing,Non-Routine,Bachelor,2.0,57874,0.336,0.426,0.668,0.122,0.64,Low
+Paralegal,Legal,Routine,Bachelor,4.3,39452,0.665,0.364,0.445,0.085,0.212,High
+SEO Specialist,Marketing,Non-Routine,Bachelor,8.5,76175,0.293,0.401,0.661,0.132,0.594,Low
+Content Writer,Creative Arts,Non-Routine,Bachelor,3.0,79671,0.12,0.303,0.781,0.106,0.933,Low
+Bank Teller,Finance,Routine,High School,2.4,20964,0.918,0.705,0.124,0.258,0.099,High
+Data Entry Clerk,Marketing,Routine,High School,5.7,15964,0.912,0.197,0.049,0.074,0.127,High
+Marketing Manager,Marketing,Non-Routine,Master,7.2,71200,0.5608453028264033,0.683,0.76,0.092,0.82,Medium
+Loan Officer,Finance,Routine,Bachelor,2.8,37054,0.646,0.621,0.421,0.011,0.253,High
+Bank Teller,Finance,Routine,High School,6.2,16957,0.898,0.513,0.275,0.202,0.072,High
+Pharmacist,Healthcare,Non-Routine,Master,16.2,115216,0.39,0.743,0.729,0.242,0.258,Low
+Data Scientist,Information Technology,Non-Routine,Master,11.9,84249,0.162,0.535,0.893,0.155,0.69,Low
+Loan Officer,Finance,Routine,Bachelor,0.0,46243,0.632,0.645,0.429,0.125,0.202,Medium
+Paralegal,Legal,Routine,Bachelor,6.7,29832,0.641,0.456,0.436,0.136,0.172,Medium
+Data Scientist,Information Technology,Non-Routine,Master,5.1,128941,0.24,0.589,0.858,0.067,0.746,Low
+Medical Lab Technician,Healthcare,Routine,Bachelor,4.9,46632,0.766,0.323,0.423,0.538,0.181,High
+Legal Lawyer,Legal,Non-Routine,PhD,19.2,150774,0.0,0.831,0.994,0.07,0.706,Low
+Paralegal,Legal,Routine,Bachelor,2.1,40887,0.733,0.346,0.486,0.055,0.161,High
+Warehouse Worker,Manufacturing,Routine,High School,4.2,22615,0.94,0.194,0.077,0.892,0.031,High
+Customer Svc Rep,Retail,Routine,High School,2.3,20808,0.777,0.809,0.23,0.172,0.079,High
+Photographer,Creative Arts,Non-Routine,Bachelor,6.1,58427,0.081,0.479,0.576,0.337,0.894,Low
+Doctor,Healthcare,Non-Routine,PhD,13.6,131973,0.15,0.917,0.939,0.559,0.764,Low
+Pilot,Transportation,Non-Routine,Bachelor,1.0,89891,0.5876804792855472,0.565,0.864,0.537,0.49,Medium
+Paralegal,Legal,Routine,Bachelor,1.6,29644,0.754,0.425,0.504,0.159,0.207,High
+Software Developer,Information Technology,Non-Routine,Bachelor,10.7,89915,0.184,0.538,0.811,0.088,0.726,Low
+Journalist,Media,Non-Routine,Bachelor,8.1,80399,0.051,0.747,0.751,0.289,0.878,Low
+Hospital Admin,Healthcare,Routine,Bachelor,12.0,40683,0.694,0.585,0.226,0.064,0.127,Medium
+Truck Driver,Transportation,Routine,High School,1.7,23519,0.797,0.241,0.204,0.436,0.0,High
+Customer Svc Rep,Retail,Routine,High School,0.0,29171,0.78,0.766,0.128,0.207,0.129,High
+Pharmacist,Healthcare,Non-Routine,Master,14.5,92130,0.305,0.671,0.838,0.325,0.351,Low
+Hospital Admin,Healthcare,Routine,Bachelor,0.4,37376,0.766,0.616,0.27,0.123,0.127,High
+Drafter,Engineering,Routine,Bachelor,3.3,30786,0.5564962385118852,0.328,0.395,0.257,0.165,Medium
+Financial Analyst,Finance,Non-Routine,Master,11.4,105352,0.36,0.551,0.83,0.139,0.572,Low
+Assembly Line Worker,Manufacturing,Routine,High School,2.8,25355,0.959,0.225,0.073,0.926,0.127,High
+Hospital Admin,Healthcare,Routine,Bachelor,0.9,48312,0.768,0.594,0.362,0.02,0.12,High
+Nurse,Healthcare,Non-Routine,Bachelor,6.5,93969,0.281,0.857,0.646,0.724,0.489,Low
+Machine Operator,Manufacturing,Routine,High School,1.7,17936,0.999,0.246,0.088,0.803,0.015,High
+Machine Learning Eng,Information Technology,Non-Routine,Master,10.6,77034,0.017,0.497,0.889,0.067,0.852,Low
+Animator,Creative Arts,Non-Routine,Bachelor,11.9,59327,0.192,0.194,0.795,0.17,0.972,Low
+Radiologist,Healthcare,Non-Routine,PhD,12.5,123129,0.157,0.527,0.768,0.3,0.616,Low
+Hospital Admin,Healthcare,Routine,Bachelor,7.1,44658,0.684,0.475,0.415,0.031,0.068,Medium
+Civil Engineer,Engineering,Non-Routine,Bachelor,10.4,68630,0.209,0.612,0.889,0.574,0.62,Low
+IT Support Technician,Information Technology,Routine,High School,6.8,26128,0.65,0.472,0.405,0.275,0.122,High
+Legal Secretary,Legal,Routine,High School,9.2,23990,0.754,0.299,0.203,0.223,0.04,High
+Librarian,Education,Routine,Bachelor,4.6,49831,0.6384403511369705,0.574,0.37,0.189,0.118,Medium
+Video Editor,Creative Arts,Non-Routine,Bachelor,11.5,66919,0.145,0.471,0.694,0.211,0.912,Low
+HR Coordinator,Human Resources,Routine,Bachelor,5.2,43404,0.591,0.715,0.332,0.121,0.141,Medium
+Civil Engineer,Engineering,Non-Routine,Bachelor,5.7,85283,0.174,0.563,0.936,0.447,0.738,Low
+News Anchor,Media,Non-Routine,Bachelor,1.9,72579,0.117,0.776,0.684,0.321,0.726,Low
+Marketing Manager,Marketing,Non-Routine,Master,3.2,71798,0.119,0.685,0.781,0.109,0.808,Low
+Loan Officer,Finance,Routine,Bachelor,7.3,41931,0.67,0.635,0.38,0.111,0.201,Medium
+Retail Sales Associate,Retail,Routine,High School,4.4,38469,0.689,0.672,0.194,0.247,0.1,Medium
+Professor,Education,Non-Routine,PhD,6.8,92113,0.018,0.841,1.0,0.201,0.912,Low
+Radiologist,Healthcare,Non-Routine,PhD,5.9,155101,0.261,0.474,0.864,0.288,0.659,Low
+Investment Banker,Finance,Non-Routine,Master,3.5,104998,0.091,0.8,0.908,0.086,0.765,Low
+Printing Operator,Media,Routine,High School,0.7,25148,0.821,0.19,0.303,0.408,0.0,High
+Loan Officer,Finance,Routine,Bachelor,2.8,37054,0.646,0.621,0.421,0.011,0.253,Medium
+Recruiter,Human Resources,Non-Routine,Bachelor,11.0,80119,0.226,0.907,0.681,0.145,0.387,Low
+Doctor,Healthcare,Non-Routine,PhD,9.1,158023,0.143,0.982,1.0,0.564,0.818,Low
+IT Support Technician,Information Technology,Routine,High School,1.4,29162,0.631,0.42,0.339,0.308,0.155,Medium
+Retail Sales Associate,Retail,Routine,High School,3.7,31383,0.753,0.743,0.224,0.258,0.068,High
+Cashier,Retail,Routine,High School,8.0,15682,1.0,0.615,0.091,0.195,0.08,High
+Assembly Line Worker,Manufacturing,Routine,High School,2.9,22468,0.987,0.245,0.1,0.931,0.112,High
+Drafter,Engineering,Routine,Bachelor,5.0,35186,0.796,0.136,0.409,0.25,0.137,High
+Bank Teller,Finance,Routine,High School,5.0,26814,0.95,0.618,0.168,0.218,0.127,High
+Loan Officer,Finance,Routine,Bachelor,4.2,40709,0.683,0.572,0.45,0.075,0.161,Medium
+Investment Banker,Finance,Non-Routine,Master,5.8,70427,0.262,0.78,0.953,0.13,0.815,Low
+Printing Operator,Media,Routine,High School,0.3,34695,0.804,0.11,0.121,0.513,0.075,High
+Medical Lab Technician,Healthcare,Routine,Bachelor,6.7,49670,0.719,0.32,0.525,0.513,0.122,High
+Pilot,Transportation,Non-Routine,Bachelor,6.1,76899,0.273,0.543,0.881,0.498,0.501,Low
+Journalist,Media,Non-Routine,Bachelor,0.3,55839,0.126,0.716,0.808,0.25,0.841,Low
+Network Administrator,Information Technology,Non-Routine,Bachelor,1.9,88319,0.348,0.393,0.717,0.272,0.554,Low
+Social Media Manager,Marketing,Non-Routine,Bachelor,0.0,52071,0.196,0.546,0.634,0.043,0.783,Low
+Retail Sales Associate,Retail,Routine,High School,4.1,32260,0.695,0.681,0.235,0.342,0.085,High
+Hospital Admin,Healthcare,Routine,Bachelor,5.7,48300,0.782,0.666,0.245,0.087,0.133,High
+Photographer,Creative Arts,Non-Routine,Bachelor,8.2,89797,0.6143612887802175,0.567,0.626,0.395,1.0,Medium
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,2.7,71246,0.5183634703395752,0.589,0.556,0.244,0.336,Medium
+Marketing Manager,Marketing,Non-Routine,Master,7.2,71200,0.129,0.683,0.76,0.092,0.82,Low
+Printing Operator,Media,Routine,High School,7.9,22472,0.842,0.188,0.154,0.545,0.102,High
+Pharmacist,Healthcare,Non-Routine,Master,10.1,85907,0.407,0.706,0.728,0.346,0.367,Low
+Animator,Creative Arts,Non-Routine,Bachelor,8.2,93074,0.161,0.379,0.849,0.243,0.927,Low
+Paralegal,Legal,Routine,Bachelor,7.5,28884,0.694,0.355,0.363,0.162,0.205,High
+Network Administrator,Information Technology,Non-Routine,Bachelor,4.5,94964,0.409,0.341,0.724,0.259,0.524,Medium
+Legal Secretary,Legal,Routine,High School,3.0,24497,0.894,0.314,0.193,0.128,0.132,High
+Nurse,Healthcare,Non-Routine,Bachelor,2.6,56682,0.274,0.944,0.668,0.64,0.448,Low
+Customer Svc Rep,Retail,Routine,High School,0.0,16117,0.859,0.807,0.204,0.228,0.057,High
+Legal Lawyer,Legal,Non-Routine,PhD,19.2,97699,0.122,0.842,0.97,0.123,0.621,Low
+Drafter,Engineering,Routine,Bachelor,10.6,44836,0.671,0.274,0.365,0.148,0.233,High
+Social Media Manager,Marketing,Non-Routine,Bachelor,13.2,65158,0.293,0.541,0.629,0.131,0.654,Low
+Truck Driver,Transportation,Routine,High School,2.2,23598,0.6392230924267266,0.188,0.256,0.509,0.013,Medium
+Accountant,Finance,Routine,Bachelor,5.1,30417,0.724,0.368,0.582,0.088,0.179,High
+Animator,Creative Arts,Non-Routine,Bachelor,9.1,96661,0.4933479600181552,0.234,0.779,0.213,0.902,Medium
+IT Support Technician,Information Technology,Routine,High School,6.3,25281,0.713,0.478,0.397,0.405,0.188,High
+Radiologist,Healthcare,Non-Routine,PhD,20.5,137299,0.142,0.538,0.91,0.324,0.568,Low
+Hospital Admin,Healthcare,Routine,Bachelor,11.0,33722,0.755,0.641,0.341,0.165,0.151,High
+Mechanical Engineer,Engineering,Non-Routine,Bachelor,1.9,55708,0.23,0.482,0.871,0.505,0.777,Low
+Retail Sales Associate,Retail,Routine,High School,2.1,22135,0.719,0.691,0.17,0.19,0.145,High
+News Anchor,Media,Non-Routine,Bachelor,3.0,69087,0.102,0.791,0.725,0.3,0.715,Low
+Journalist,Media,Non-Routine,Bachelor,8.1,80399,0.48340678921841507,0.747,0.751,0.289,0.878,Medium
+Radiologist,Healthcare,Non-Routine,PhD,5.9,155101,0.4717836683693463,0.474,0.864,0.288,0.659,Medium
+Production Manager,Manufacturing,Non-Routine,Bachelor,10.1,67646,0.348,0.698,0.67,0.43,0.52,Low
+Loan Officer,Finance,Routine,Bachelor,5.7,29382,0.66,0.598,0.407,0.074,0.354,High
+Retail Sales Associate,Retail,Routine,High School,2.7,25104,0.767,0.826,0.108,0.298,0.132,High
+Warehouse Worker,Manufacturing,Routine,High School,7.9,30848,0.867,0.174,0.129,0.962,0.051,High
+Loan Officer,Finance,Routine,Bachelor,3.3,52341,0.587,0.672,0.396,0.156,0.217,Medium
+Recruiter,Human Resources,Non-Routine,Bachelor,9.1,70416,0.225,0.942,0.627,0.088,0.382,Low
+Medical Lab Technician,Healthcare,Routine,Bachelor,1.7,44346,0.767,0.349,0.476,0.491,0.095,High
+Bank Teller,Finance,Routine,High School,3.6,20850,0.867,0.56,0.204,0.234,0.043,High
+Retail Sales Associate,Retail,Routine,High School,6.9,28597,0.748,0.691,0.244,0.333,0.021,High
+Librarian,Education,Routine,Bachelor,12.7,30317,0.574,0.447,0.406,0.151,0.16,Medium
+Loan Officer,Finance,Routine,Bachelor,5.7,29382,0.66,0.598,0.407,0.074,0.354,Medium
+Nurse,Healthcare,Non-Routine,Bachelor,8.4,92505,0.194,0.823,0.764,0.717,0.463,Low
+CNC Operator,Manufacturing,Routine,High School,6.3,23925,0.879,0.012,0.165,0.68,0.024,High
+Customer Svc Rep,Retail,Routine,High School,3.5,27895,0.816,0.775,0.196,0.217,0.076,High
+Machine Learning Eng,Information Technology,Non-Routine,Master,16.6,126767,0.082,0.578,0.909,0.177,0.875,Low
+Content Writer,Creative Arts,Non-Routine,Bachelor,4.5,84091,0.124,0.369,0.781,0.119,0.907,Low
+Pilot,Transportation,Non-Routine,Bachelor,9.0,88975,0.273,0.476,0.952,0.534,0.592,Low
+HR Coordinator,Human Resources,Routine,Bachelor,3.2,46053,0.644,0.725,0.343,0.04,0.133,Medium
+Accountant,Finance,Routine,Bachelor,1.2,23889,0.772,0.316,0.424,0.138,0.129,High
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,8.9,65414,0.4521991657316961,0.577,0.548,0.17,0.293,Medium
+Doctor,Healthcare,Non-Routine,PhD,5.6,157027,0.123,0.807,0.892,0.586,0.785,Low
+Doctor,Healthcare,Non-Routine,PhD,3.2,145548,0.102,0.867,1.0,0.632,0.699,Low
+Recruiter,Human Resources,Non-Routine,Bachelor,6.5,73179,0.355,0.98,0.634,0.059,0.398,Low
+HR Coordinator,Human Resources,Routine,Bachelor,9.4,44499,0.692,0.632,0.255,0.052,0.204,High
+Network Administrator,Information Technology,Non-Routine,Bachelor,9.9,78092,0.366,0.337,0.746,0.191,0.474,Low
+Data Scientist,Information Technology,Non-Routine,Master,9.8,123567,0.134,0.56,0.954,0.101,0.895,Low
+Paralegal,Legal,Routine,Bachelor,12.0,38576,0.686,0.442,0.398,0.03,0.147,Medium
+Store Manager,Retail,Non-Routine,Bachelor,4.0,53592,0.27,0.823,0.701,0.132,0.409,Low
+Cashier,Retail,Routine,High School,2.3,28607,0.987,0.531,0.099,0.206,0.094,High
+Animator,Creative Arts,Non-Routine,Bachelor,10.8,64274,0.14,0.316,0.743,0.204,0.8,Low
+Legal Lawyer,Legal,Non-Routine,PhD,9.6,120784,0.004,0.797,0.882,0.199,0.746,Low
+Data Entry Operator,Information Technology,Routine,High School,0.0,16880,0.974,0.108,0.039,0.096,0.046,High
+Retail Sales Associate,Retail,Routine,High School,4.1,21367,0.538459752476182,0.76,0.251,0.346,0.077,Medium
+HR Coordinator,Human Resources,Routine,Bachelor,3.1,43400,0.5401239313459516,0.722,0.348,0.088,0.187,Medium
+Hospital Admin,Healthcare,Routine,Bachelor,11.0,34732,0.687,0.637,0.331,0.053,0.204,High
+Doctor,Healthcare,Non-Routine,PhD,19.0,126667,0.296,0.796,1.0,0.586,0.814,Low
+Customer Svc Rep,Retail,Routine,High School,0.3,24347,0.705,0.811,0.2,0.159,0.133,High
+Assembly Line Worker,Manufacturing,Routine,High School,3.9,25231,1.0,0.168,0.06,0.876,0.0,High
+Loan Officer,Finance,Routine,Bachelor,1.6,45084,0.65,0.542,0.475,0.144,0.189,High
+Data Entry Operator,Information Technology,Routine,High School,1.9,31504,1.0,0.221,0.102,0.128,0.0,High
+Pilot,Transportation,Non-Routine,Bachelor,1.6,92980,0.341,0.498,0.923,0.474,0.49,Low
+Machine Learning Eng,Information Technology,Non-Routine,Master,9.4,127529,0.05,0.507,0.954,0.047,0.898,Low
+IT Support Technician,Information Technology,Routine,High School,2.1,25282,0.659,0.496,0.417,0.314,0.241,High
+Software Developer,Information Technology,Non-Routine,Bachelor,10.0,70346,0.231,0.443,0.902,0.096,0.784,Low
+Bank Teller,Finance,Routine,High School,3.6,26572,0.851,0.577,0.223,0.239,0.037,High
+SEO Specialist,Marketing,Non-Routine,Bachelor,8.5,60140,0.358,0.389,0.698,0.023,0.626,Low
+HR Coordinator,Human Resources,Routine,Bachelor,9.2,40448,0.63,0.649,0.249,0.081,0.182,High
+Mechanical Engineer,Engineering,Non-Routine,Bachelor,3.6,74789,0.275,0.483,0.889,0.469,0.686,Low
+Customer Svc Rep,Retail,Routine,High School,1.9,18592,0.82,0.779,0.214,0.304,0.144,High
+Pharmacist,Healthcare,Non-Routine,Master,13.7,81295,0.254,0.766,0.789,0.343,0.404,Low
+Taxi Driver,Transportation,Routine,High School,0.0,28707,0.939,0.477,0.11,0.314,0.037,High
+Recruiter,Human Resources,Non-Routine,Bachelor,6.1,96056,0.245,0.901,0.635,0.112,0.448,Low
+Editor,Media,Non-Routine,Bachelor,3.8,77673,0.141,0.354,0.779,0.117,0.817,Low
+Photographer,Creative Arts,Non-Routine,Bachelor,8.2,89797,0.123,0.567,0.626,0.395,1.0,Low
+HR Coordinator,Human Resources,Routine,Bachelor,7.8,35127,0.635,0.766,0.316,0.11,0.086,High
+Legal Secretary,Legal,Routine,High School,7.9,18292,0.857,0.282,0.209,0.033,0.001,High
+Marketing Manager,Marketing,Non-Routine,Master,14.8,121771,0.094,0.68,0.809,0.161,0.83,Low
+HR Coordinator,Human Resources,Routine,Bachelor,7.1,41972,0.662,0.725,0.324,0.104,0.187,Medium
+Legal Lawyer,Legal,Non-Routine,PhD,7.2,153635,0.4839359807791131,0.732,0.874,0.156,0.669,Medium
+Production Manager,Manufacturing,Non-Routine,Bachelor,7.7,89877,0.328,0.612,0.738,0.419,0.564,Low
+Customer Svc Rep,Retail,Routine,High School,3.6,15000,0.778,0.807,0.272,0.128,0.158,High
+Journalist,Media,Non-Routine,Bachelor,3.2,79021,0.148,0.66,0.802,0.232,0.885,Low
+Data Entry Operator,Information Technology,Routine,High School,6.4,27007,0.967,0.251,0.144,0.143,0.091,High
+Editor,Media,Non-Routine,Bachelor,9.2,91795,0.5179749927536133,0.331,0.79,0.153,0.797,Medium
+Drafter,Engineering,Routine,Bachelor,8.8,41947,0.7,0.171,0.345,0.242,0.246,High
+Pharmacist,Healthcare,Non-Routine,Master,5.9,123701,0.447,0.609,0.77,0.319,0.429,Low
+Recruiter,Human Resources,Non-Routine,Bachelor,9.6,65795,0.26,0.913,0.664,0.137,0.414,Low
+Investment Banker,Finance,Non-Routine,Master,6.6,94542,0.191,0.762,0.927,0.055,0.701,Low
+Paralegal,Legal,Routine,Bachelor,4.3,39452,0.6052825921483994,0.364,0.445,0.085,0.212,Medium
+E-commerce Manager,Retail,Non-Routine,Bachelor,7.3,83048,0.203,0.526,0.726,0.126,0.793,Low
+Marketing Manager,Marketing,Non-Routine,Master,11.9,85405,0.139,0.641,0.891,0.072,0.842,Low
+Pharmacist,Healthcare,Non-Routine,Master,16.8,88419,0.409,0.736,0.806,0.35,0.426,Medium
+Pharmacist,Healthcare,Non-Routine,Master,9.9,105232,0.397,0.707,0.793,0.276,0.359,Low
+Loan Officer,Finance,Routine,Bachelor,11.8,37361,0.599,0.662,0.352,0.181,0.186,High
+Paralegal,Legal,Routine,Bachelor,7.7,24176,0.662,0.452,0.37,0.145,0.235,Medium
+Electrical Engineer,Engineering,Non-Routine,Bachelor,8.8,79076,0.242,0.558,0.871,0.342,0.743,Low
+Assembly Line Worker,Manufacturing,Routine,High School,8.1,31511,0.94,0.204,0.092,0.958,0.043,High
+Nurse,Healthcare,Non-Routine,Bachelor,7.9,92699,0.27,0.935,0.737,0.651,0.486,Low
+Pharmacist,Healthcare,Non-Routine,Master,9.4,99020,0.331,0.701,0.741,0.385,0.495,Low
+Accountant,Finance,Routine,Bachelor,4.8,42241,0.818,0.263,0.538,0.134,0.242,High
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,7.8,59782,0.405,0.576,0.511,0.088,0.311,Medium
+Pharmacist,Healthcare,Non-Routine,Master,5.1,71277,0.379,0.706,0.751,0.36,0.392,Low
+HR Coordinator,Human Resources,Routine,Bachelor,7.8,33517,0.549,0.558,0.341,0.106,0.139,High
+IT Support Technician,Information Technology,Routine,High School,1.5,26931,0.653,0.632,0.425,0.309,0.157,Medium
+Financial Analyst,Finance,Non-Routine,Master,5.3,110083,0.3,0.561,0.849,0.03,0.629,Low
+Mechanical Engineer,Engineering,Non-Routine,Bachelor,1.9,62053,0.136,0.55,0.875,0.422,0.679,Low
+Legal Lawyer,Legal,Non-Routine,PhD,7.2,153635,0.4615117520033289,0.732,0.874,0.156,0.669,Medium
+Video Editor,Creative Arts,Non-Routine,Bachelor,3.7,63759,0.228,0.423,0.808,0.168,0.896,Low
+Graphic Designer,Creative Arts,Non-Routine,Bachelor,6.0,48138,0.214,0.438,0.648,0.278,1.0,Low
+IT Support Technician,Information Technology,Routine,High School,2.5,26382,0.774,0.518,0.384,0.3,0.137,High
+Data Scientist,Information Technology,Non-Routine,Master,11.9,86157,0.165,0.588,0.966,0.056,0.831,Low
+Animator,Creative Arts,Non-Routine,Bachelor,5.6,78344,0.164,0.315,0.715,0.151,1.0,Low
+Teaching Assistant,Education,Routine,Bachelor,5.6,32436,0.535,0.758,0.377,0.217,0.198,High
+Teaching Assistant,Education,Routine,Bachelor,8.9,36692,0.592,0.727,0.442,0.261,0.253,Medium
+Content Writer,Creative Arts,Non-Routine,Bachelor,8.9,67326,0.173,0.376,0.753,0.187,0.947,Low
+Investment Banker,Finance,Non-Routine,Master,13.4,124735,0.23,0.653,0.933,0.11,0.699,Low
+E-commerce Manager,Retail,Non-Routine,Bachelor,3.7,66107,0.217,0.476,0.67,0.057,0.602,Low
+Social Media Manager,Marketing,Non-Routine,Bachelor,1.9,89300,0.268,0.692,0.589,0.083,0.749,Low
+Network Administrator,Information Technology,Non-Routine,Bachelor,7.1,60612,0.369,0.38,0.75,0.144,0.556,Low
+Bank Teller,Finance,Routine,High School,4.4,31606,0.925,0.556,0.237,0.168,0.061,High
+Customer Svc Rep,Retail,Routine,High School,5.9,21826,0.744,0.754,0.251,0.214,0.128,High
+Quality Inspector,Manufacturing,Routine,High School,7.6,19807,0.877,0.244,0.284,0.59,0.112,High
+Teaching Assistant,Education,Routine,Bachelor,7.5,29662,0.604,0.71,0.369,0.184,0.231,High
+Professor,Education,Non-Routine,PhD,11.1,135884,0.063,0.933,0.938,0.2,0.954,Low
+Printing Operator,Media,Routine,High School,1.5,16646,0.903,0.172,0.216,0.456,0.059,High
+Warehouse Worker,Manufacturing,Routine,High School,8.2,23233,0.879,0.213,0.088,0.9,0.034,High
+Medical Lab Technician,Healthcare,Routine,Bachelor,7.5,31767,0.736,0.315,0.541,0.543,0.121,High
+Machine Learning Eng,Information Technology,Non-Routine,Master,15.2,74975,0.159,0.532,0.893,0.182,0.793,Low
+Financial Analyst,Finance,Non-Routine,Master,6.7,124242,0.334,0.467,0.708,0.126,0.669,Low
+Recruiter,Human Resources,Non-Routine,Bachelor,10.6,61994,0.31,0.831,0.565,0.086,0.361,Low
+Loan Officer,Finance,Routine,Bachelor,11.8,37361,0.6001003849530627,0.662,0.352,0.181,0.186,Medium
+Animator,Creative Arts,Non-Routine,Bachelor,9.1,96661,0.132,0.234,0.779,0.213,0.902,Low
+Bank Teller,Finance,Routine,High School,3.6,36092,0.904,0.56,0.158,0.226,0.071,High
+Retail Sales Associate,Retail,Routine,High School,6.0,39276,0.667,0.753,0.191,0.339,0.122,High
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,2.7,71246,0.432,0.589,0.556,0.244,0.336,Low
+SEO Specialist,Marketing,Non-Routine,Bachelor,6.3,88147,0.278,0.44,0.685,0.088,0.649,Low
+Animator,Creative Arts,Non-Routine,Bachelor,6.3,52595,0.11,0.258,0.77,0.094,0.924,Low
+Medical Lab Technician,Healthcare,Routine,Bachelor,10.2,33295,0.767,0.273,0.461,0.51,0.101,High
+Content Writer,Creative Arts,Non-Routine,Bachelor,5.5,71948,0.167,0.304,0.818,0.11,0.925,Low
+Pharmacist,Healthcare,Non-Routine,Master,12.7,108430,0.391,0.77,0.828,0.301,0.334,Low
+Delivery Driver,Transportation,Routine,High School,5.7,27476,0.922,0.302,0.106,0.431,0.0,High
+Mechanical Engineer,Engineering,Non-Routine,Bachelor,9.0,75754,0.081,0.602,0.915,0.461,0.708,Low
+Loan Officer,Finance,Routine,Bachelor,3.3,52341,0.587,0.672,0.396,0.156,0.217,High
+Store Manager,Retail,Non-Routine,Bachelor,9.1,94232,0.351,0.696,0.584,0.282,0.418,Low
+SEO Specialist,Marketing,Non-Routine,Bachelor,8.2,49879,0.191,0.442,0.673,0.095,0.617,Low
+IT Support Technician,Information Technology,Routine,High School,0.0,28008,0.673,0.46,0.395,0.248,0.172,High
+Paralegal,Legal,Routine,Bachelor,5.2,32650,0.715,0.367,0.388,0.053,0.206,High
+Electrical Engineer,Engineering,Non-Routine,Bachelor,9.3,90708,0.208,0.518,1.0,0.397,0.71,Low
+Marketing Manager,Marketing,Non-Routine,Master,3.6,107776,0.099,0.633,0.822,0.066,0.848,Low
+Radiologist,Healthcare,Non-Routine,PhD,5.9,155101,0.49693480765231024,0.474,0.864,0.288,0.659,Medium
+Teacher,Education,Non-Routine,Master,9.1,129867,0.232,0.987,0.804,0.22,0.738,Low
+Retail Sales Associate,Retail,Routine,High School,5.6,26155,0.818,0.765,0.283,0.315,0.129,High
+Retail Sales Associate,Retail,Routine,High School,5.5,24851,0.4940366403899623,0.659,0.241,0.354,0.0,Medium
+Loan Officer,Finance,Routine,Bachelor,3.7,50952,0.675,0.614,0.523,0.068,0.173,Medium
+Network Administrator,Information Technology,Non-Routine,Bachelor,4.5,94964,0.409,0.341,0.724,0.259,0.524,Low
+Financial Analyst,Finance,Non-Routine,Master,7.3,72545,0.322,0.431,0.772,0.151,0.704,Low
+IT Support Technician,Information Technology,Routine,High School,3.5,22740,0.657,0.471,0.429,0.383,0.22,High
+Loan Officer,Finance,Routine,Bachelor,7.3,41931,0.67,0.635,0.38,0.111,0.201,High
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,6.5,62647,0.347,0.648,0.686,0.195,0.292,Low
+IT Support Technician,Information Technology,Routine,High School,2.9,26760,0.653,0.511,0.349,0.355,0.253,High
+School Counselor,Education,Non-Routine,Master,11.4,99379,0.065,0.947,0.719,0.198,0.497,Low
+Financial Analyst,Finance,Non-Routine,Master,9.7,76530,0.361,0.576,0.85,0.078,0.62,Low
+Video Editor,Creative Arts,Non-Routine,Bachelor,7.0,60772,0.15,0.292,0.668,0.134,0.932,Low
+HR Coordinator,Human Resources,Routine,Bachelor,7.8,35127,0.635,0.766,0.316,0.11,0.086,Medium
+Librarian,Education,Routine,Bachelor,4.6,49831,0.694,0.574,0.37,0.189,0.118,Medium
+Medical Lab Technician,Healthcare,Routine,Bachelor,11.7,30482,0.746,0.258,0.424,0.478,0.193,High
+Printing Operator,Media,Routine,High School,8.4,27189,0.983,0.288,0.188,0.549,0.082,High
+Medical Lab Technician,Healthcare,Routine,Bachelor,6.1,30884,0.719,0.391,0.535,0.472,0.182,High
+Production Manager,Manufacturing,Non-Routine,Bachelor,1.8,88462,0.345,0.639,0.737,0.401,0.452,Low
+Legal Lawyer,Legal,Non-Routine,PhD,9.7,116801,0.14,0.831,0.981,0.099,0.655,Low
+Legal Lawyer,Legal,Non-Routine,PhD,3.9,118850,0.061,0.8,0.939,0.081,0.664,Low
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,2.2,55139,0.454,0.549,0.607,0.165,0.36,Medium
+Production Manager,Manufacturing,Non-Routine,Bachelor,2.4,62956,0.6248635209708835,0.806,0.767,0.496,0.439,Medium
+E-commerce Manager,Retail,Non-Routine,Bachelor,11.9,66567,0.221,0.378,0.693,0.171,0.646,Low
+Animator,Creative Arts,Non-Routine,Bachelor,5.3,61351,0.109,0.274,0.866,0.241,0.958,Low
+School Counselor,Education,Non-Routine,Master,2.4,88186,0.238,0.969,0.719,0.197,0.661,Low
+Pilot,Transportation,Non-Routine,Bachelor,1.0,89891,0.305,0.565,0.864,0.537,0.49,Low
+Drafter,Engineering,Routine,Bachelor,5.0,35186,0.4572320761049524,0.136,0.409,0.25,0.137,Medium
+Mechanical Engineer,Engineering,Non-Routine,Bachelor,10.7,51202,0.236,0.524,0.911,0.46,0.724,Low
+Legal Lawyer,Legal,Non-Routine,PhD,18.1,153092,0.08,0.752,0.971,0.203,0.647,Low
+Loan Officer,Finance,Routine,Bachelor,9.9,29123,0.68,0.634,0.415,0.059,0.214,High
+SEO Specialist,Marketing,Non-Routine,Bachelor,11.5,56899,0.251,0.456,0.816,0.11,0.555,Low
+Data Entry Operator,Information Technology,Routine,High School,0.6,31785,0.93,0.173,0.115,0.125,0.114,High
+Legal Lawyer,Legal,Non-Routine,PhD,4.7,131348,0.114,0.751,0.908,0.162,0.739,Low
+Video Editor,Creative Arts,Non-Routine,Bachelor,1.6,81759,0.231,0.408,0.671,0.211,0.886,Low
+Taxi Driver,Transportation,Routine,High School,2.0,20898,0.872,0.468,0.183,0.257,0.052,High
+Pharmacist,Healthcare,Non-Routine,Master,2.4,114299,0.355,0.698,0.79,0.294,0.306,Low
+Loan Officer,Finance,Routine,Bachelor,9.8,44750,0.704,0.599,0.356,0.092,0.163,High
+Recruiter,Human Resources,Non-Routine,Bachelor,10.7,69932,0.278,0.849,0.599,0.091,0.411,Low
+HR Coordinator,Human Resources,Routine,Bachelor,9.4,44499,0.692,0.632,0.255,0.052,0.204,Medium
+Legal Lawyer,Legal,Non-Routine,PhD,2.3,122450,0.024,0.863,0.922,0.228,0.672,Low
+Financial Analyst,Finance,Non-Routine,Master,7.7,96318,0.19,0.492,0.807,0.142,0.635,Low
+Financial Analyst,Finance,Non-Routine,Master,7.1,86857,0.272,0.449,0.816,0.055,0.529,Low
+Loan Officer,Finance,Routine,Bachelor,3.7,50952,0.561352578602786,0.614,0.523,0.068,0.173,Medium
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,2.7,71246,0.432,0.589,0.556,0.244,0.336,Medium
+Hospital Admin,Healthcare,Routine,Bachelor,12.0,40683,0.694,0.585,0.226,0.064,0.127,High
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,7.2,57992,0.337,0.646,0.706,0.252,0.224,Low
+Professor,Education,Non-Routine,PhD,11.3,164791,0.064,0.759,0.915,0.13,0.985,Low
+Retail Sales Associate,Retail,Routine,High School,5.9,31846,0.676,0.572,0.247,0.232,0.089,Medium
+Mechanical Engineer,Engineering,Non-Routine,Bachelor,0.9,59176,0.154,0.45,0.862,0.498,0.712,Low
+Teaching Assistant,Education,Routine,Bachelor,7.3,45159,0.619,0.695,0.374,0.212,0.197,Medium
+HR Coordinator,Human Resources,Routine,Bachelor,3.4,43828,0.631,0.736,0.322,0.082,0.208,High
+CNC Operator,Manufacturing,Routine,High School,2.3,33417,0.745,0.069,0.176,0.732,0.051,High
+Data Scientist,Information Technology,Non-Routine,Master,3.4,82691,0.279,0.629,0.916,0.11,0.782,Low
+Paralegal,Legal,Routine,Bachelor,4.8,35363,0.651,0.393,0.404,0.089,0.117,Medium
+Machine Operator,Manufacturing,Routine,High School,0.0,30883,0.992,0.218,0.115,0.845,0.065,High
+Network Administrator,Information Technology,Non-Routine,Bachelor,6.8,59222,0.372,0.409,0.721,0.211,0.564,Low
+Network Administrator,Information Technology,Non-Routine,Bachelor,5.7,57316,0.5532600696602391,0.355,0.776,0.226,0.552,Medium
+Pilot,Transportation,Non-Routine,Bachelor,6.6,61895,0.26,0.554,0.792,0.44,0.452,Low
+Teacher,Education,Non-Routine,Master,11.6,84158,0.049,1.0,0.774,0.303,0.735,Low
+HR Coordinator,Human Resources,Routine,Bachelor,3.2,46053,0.644,0.725,0.343,0.04,0.133,High
+Delivery Driver,Transportation,Routine,High School,8.0,21510,0.913,0.323,0.154,0.405,0.065,High
+Accountant,Finance,Routine,Bachelor,3.6,36363,0.819,0.335,0.513,0.133,0.147,High
+Investment Banker,Finance,Non-Routine,Master,8.3,109115,0.095,0.834,0.894,0.128,0.667,Low
+Radiologist,Healthcare,Non-Routine,PhD,13.1,99868,0.19,0.588,0.979,0.277,0.592,Low
+Customer Svc Rep,Retail,Routine,High School,4.1,30299,0.782,0.764,0.219,0.216,0.16,High
+Data Entry Operator,Information Technology,Routine,High School,2.7,27182,0.918,0.188,0.137,0.221,0.063,High
+CNC Operator,Manufacturing,Routine,High School,3.1,30276,0.866,0.083,0.225,0.632,0.061,High
+Production Manager,Manufacturing,Non-Routine,Bachelor,5.0,55780,0.33,0.628,0.585,0.372,0.439,Low
+Customer Svc Rep,Retail,Routine,High School,2.1,27565,0.835,0.801,0.123,0.208,0.21,High
+Drafter,Engineering,Routine,Bachelor,6.3,35572,0.671,0.216,0.463,0.178,0.165,High
+News Anchor,Media,Non-Routine,Bachelor,8.1,76915,0.125,0.84,0.651,0.324,0.725,Low
+Warehouse Worker,Manufacturing,Routine,High School,4.7,23845,0.886,0.238,0.085,0.897,0.075,High
+Data Scientist,Information Technology,Non-Routine,Master,8.8,85896,0.165,0.607,0.869,0.107,0.879,Low
+Photographer,Creative Arts,Non-Routine,Bachelor,7.0,76657,0.112,0.477,0.558,0.442,0.857,Low
+Store Manager,Retail,Non-Routine,Bachelor,7.7,53434,0.352,0.828,0.693,0.176,0.416,Low
+Medical Lab Technician,Healthcare,Routine,Bachelor,2.4,30653,0.698,0.331,0.447,0.469,0.246,Medium
+Delivery Driver,Transportation,Routine,High School,5.6,31033,0.924,0.247,0.141,0.352,0.085,High
+Teaching Assistant,Education,Routine,Bachelor,9.1,42089,0.669,0.692,0.406,0.191,0.201,High
+Taxi Driver,Transportation,Routine,High School,1.4,32498,0.939,0.527,0.081,0.339,0.0,High
+Retail Sales Associate,Retail,Routine,High School,5.0,26160,0.669,0.676,0.254,0.303,0.046,Medium
+Cashier,Retail,Routine,High School,8.0,15682,0.4791844148070291,0.615,0.091,0.195,0.08,Medium
+Recruiter,Human Resources,Non-Routine,Bachelor,5.0,56403,0.248,0.828,0.606,0.066,0.442,Low
+Recruiter,Human Resources,Non-Routine,Bachelor,7.9,72634,0.245,0.811,0.596,0.058,0.446,Low
+Printing Operator,Media,Routine,High School,0.0,21666,0.842,0.162,0.153,0.541,0.04,High
+Librarian,Education,Routine,Bachelor,4.6,49831,0.694,0.574,0.37,0.189,0.118,High
+Machine Learning Eng,Information Technology,Non-Routine,Master,9.6,94699,0.152,0.524,0.913,0.093,0.93,Low
+Data Entry Clerk,Marketing,Routine,High School,5.4,30782,0.876,0.269,0.116,0.134,0.123,High
+Loan Officer,Finance,Routine,Bachelor,11.8,37361,0.599,0.662,0.352,0.181,0.186,Medium
+Legal Secretary,Legal,Routine,High School,8.0,24419,0.723,0.334,0.206,0.089,0.152,High
+Legal Secretary,Legal,Routine,High School,2.7,30761,0.839,0.257,0.209,0.249,0.068,High
+Data Scientist,Information Technology,Non-Routine,Master,7.6,75475,0.106,0.605,0.924,0.175,0.775,Low
+Hospital Admin,Healthcare,Routine,Bachelor,7.5,26276,0.643,0.631,0.331,0.06,0.195,High
+Store Manager,Retail,Non-Routine,Bachelor,11.2,76855,0.332,0.715,0.554,0.278,0.386,Low
+Legal Secretary,Legal,Routine,High School,6.4,30371,0.852,0.246,0.204,0.076,0.177,High
+News Anchor,Media,Non-Routine,Bachelor,1.1,78116,0.225,0.83,0.725,0.278,0.626,Low
+Paralegal,Legal,Routine,Bachelor,8.8,31470,0.706,0.497,0.35,0.066,0.176,High
+Social Media Manager,Marketing,Non-Routine,Bachelor,2.2,59979,0.6183997105780124,0.636,0.603,0.137,0.746,Medium
+Photographer,Creative Arts,Non-Routine,Bachelor,1.7,84546,0.17,0.546,0.603,0.368,0.935,Low
+Pilot,Transportation,Non-Routine,Bachelor,6.4,58217,0.262,0.391,0.96,0.548,0.503,Low
+Teaching Assistant,Education,Routine,Bachelor,7.5,29662,0.604,0.71,0.369,0.184,0.231,Medium
+E-commerce Manager,Retail,Non-Routine,Bachelor,11.1,63659,0.233,0.461,0.719,0.162,0.57,Low
+Librarian,Education,Routine,Bachelor,6.7,40190,0.602,0.42,0.41,0.162,0.129,Medium
+Production Manager,Manufacturing,Non-Routine,Bachelor,8.3,61516,0.242,0.616,0.61,0.332,0.465,Low
+IT Support Technician,Information Technology,Routine,High School,1.5,26931,0.653,0.632,0.425,0.309,0.157,High
+Pharmacist,Healthcare,Non-Routine,Master,3.4,82383,0.346,0.712,0.848,0.326,0.39,Low
+Drafter,Engineering,Routine,Bachelor,6.3,35572,0.671,0.216,0.463,0.178,0.165,Medium
+Software Developer,Information Technology,Non-Routine,Bachelor,4.4,64296,0.16,0.497,0.912,0.077,0.748,Low
+Teacher,Education,Non-Routine,Master,9.1,129867,0.499858445829775,0.987,0.804,0.22,0.738,Medium
+Machine Operator,Manufacturing,Routine,High School,4.3,21640,0.907,0.224,0.182,0.776,0.011,High
+Bank Teller,Finance,Routine,High School,8.0,27914,0.871,0.593,0.204,0.125,0.011,High
+Data Entry Operator,Information Technology,Routine,High School,1.5,25254,0.997,0.189,0.153,0.273,0.004,High
+Delivery Driver,Transportation,Routine,High School,1.9,36782,0.895,0.392,0.046,0.324,0.015,High
+Medical Lab Technician,Healthcare,Routine,Bachelor,2.4,30653,0.698,0.331,0.447,0.469,0.246,High
+Civil Engineer,Engineering,Non-Routine,Bachelor,2.0,63684,0.216,0.593,0.905,0.53,0.659,Low
+Medical Lab Technician,Healthcare,Routine,Bachelor,3.4,33831,0.773,0.31,0.516,0.585,0.204,High
+Pilot,Transportation,Non-Routine,Bachelor,11.1,66346,0.441,0.495,0.92,0.463,0.509,Low
+Customer Svc Rep,Retail,Routine,High School,5.6,27875,0.771,0.67,0.173,0.22,0.026,High
+Machine Learning Eng,Information Technology,Non-Routine,Master,5.1,92468,0.02,0.463,0.983,0.171,0.829,Low
+Loan Officer,Finance,Routine,Bachelor,0.0,32277,0.629,0.565,0.33,0.096,0.125,Medium
+Delivery Driver,Transportation,Routine,High School,2.5,37633,1.0,0.282,0.078,0.473,0.129,High
+Photographer,Creative Arts,Non-Routine,Bachelor,14.1,54914,0.019,0.558,0.563,0.359,0.91,Low
+Store Manager,Retail,Non-Routine,Bachelor,7.1,78109,0.246,0.783,0.581,0.13,0.361,Low
+Teaching Assistant,Education,Routine,Bachelor,0.7,40695,0.61,0.696,0.371,0.176,0.235,Medium
+Machine Learning Eng,Information Technology,Non-Routine,Master,7.0,114101,0.121,0.486,0.886,0.126,0.808,Low
+News Anchor,Media,Non-Routine,Bachelor,8.0,56477,0.139,0.826,0.676,0.268,0.704,Low
+Graphic Designer,Creative Arts,Non-Routine,Bachelor,7.7,48019,0.062,0.503,0.751,0.325,0.962,Low
+Truck Driver,Transportation,Routine,High School,5.2,21924,0.847,0.197,0.147,0.375,0.06,High
+HR Coordinator,Human Resources,Routine,Bachelor,7.8,35127,0.5498667669957237,0.766,0.316,0.11,0.086,Medium
+Radiologist,Healthcare,Non-Routine,PhD,6.2,156776,0.181,0.484,0.964,0.328,0.544,Low
+Radiologist,Healthcare,Non-Routine,PhD,4.7,123889,0.158,0.604,0.82,0.309,0.701,Low
+Nurse,Healthcare,Non-Routine,Bachelor,7.9,92699,0.4988294580844749,0.935,0.737,0.651,0.486,Medium
+Drafter,Engineering,Routine,Bachelor,9.4,36382,0.707,0.146,0.357,0.205,0.255,High
+Graphic Designer,Creative Arts,Non-Routine,Bachelor,9.7,54800,0.129,0.548,0.683,0.269,0.896,Low
+Graphic Designer,Creative Arts,Non-Routine,Bachelor,4.2,61588,0.171,0.471,0.658,0.324,0.922,Low
+SEO Specialist,Marketing,Non-Routine,Bachelor,11.1,66541,0.287,0.414,0.713,0.093,0.641,Low
+Warehouse Worker,Manufacturing,Routine,High School,7.0,18947,0.5329639004675331,0.219,0.099,0.956,0.047,Medium
+News Anchor,Media,Non-Routine,Bachelor,7.8,59732,0.162,0.839,0.626,0.357,0.717,Low
+Journalist,Media,Non-Routine,Bachelor,4.5,84146,0.1,0.684,0.808,0.341,0.807,Low
+IT Support Technician,Information Technology,Routine,High School,7.4,23099,0.559123357863187,0.474,0.387,0.251,0.178,Medium
+Professor,Education,Non-Routine,PhD,20.1,151374,0.154,0.806,0.967,0.194,0.942,Low
+Civil Engineer,Engineering,Non-Routine,Bachelor,9.4,57812,0.281,0.623,0.888,0.548,0.759,Low
+Teaching Assistant,Education,Routine,Bachelor,9.0,28130,0.711,0.672,0.332,0.196,0.329,High
+Legal Lawyer,Legal,Non-Routine,PhD,15.8,117264,0.104,0.843,0.957,0.021,0.66,Low
+IT Support Technician,Information Technology,Routine,High School,7.4,23099,0.752,0.474,0.387,0.251,0.178,High
+Journalist,Media,Non-Routine,Bachelor,4.7,75583,0.099,0.714,0.76,0.321,0.826,Low
+Medical Lab Technician,Healthcare,Routine,Bachelor,1.7,47417,0.693,0.29,0.5,0.53,0.183,High
+Taxi Driver,Transportation,Routine,High School,1.3,25700,0.945,0.445,0.082,0.292,0.0,High
+Retail Sales Associate,Retail,Routine,High School,4.1,32260,0.695,0.681,0.235,0.342,0.085,Medium
+Accountant,Finance,Routine,Bachelor,8.6,44833,0.779,0.358,0.407,0.081,0.16,High
+Quality Inspector,Manufacturing,Routine,High School,4.0,16897,0.808,0.17,0.273,0.473,0.142,High
+Taxi Driver,Transportation,Routine,High School,4.6,21998,0.83,0.557,0.166,0.294,0.0,High
+Data Entry Clerk,Marketing,Routine,High School,1.1,20232,0.877,0.164,0.036,0.149,0.0,High
+News Anchor,Media,Non-Routine,Bachelor,4.0,82671,0.123,0.792,0.702,0.25,0.737,Low
+News Anchor,Media,Non-Routine,Bachelor,5.2,79951,0.234,0.771,0.621,0.341,0.631,Low
+Paralegal,Legal,Routine,Bachelor,2.7,37647,0.635,0.32,0.368,0.137,0.14,Medium
+Drafter,Engineering,Routine,Bachelor,3.3,30786,0.706,0.328,0.395,0.257,0.165,High
+Pilot,Transportation,Non-Routine,Bachelor,9.8,66166,0.282,0.497,0.915,0.414,0.433,Low
+Paralegal,Legal,Routine,Bachelor,12.0,38576,0.686,0.442,0.398,0.03,0.147,High
+Paralegal,Legal,Routine,Bachelor,4.8,35363,0.651,0.393,0.404,0.089,0.117,High
+Network Administrator,Information Technology,Non-Routine,Bachelor,4.7,63025,0.396,0.394,0.776,0.127,0.499,Low
+Doctor,Healthcare,Non-Routine,PhD,3.8,141061,0.061,0.865,0.904,0.558,0.797,Low
+Production Manager,Manufacturing,Non-Routine,Bachelor,7.6,51177,0.317,0.742,0.6,0.419,0.561,Low
+Video Editor,Creative Arts,Non-Routine,Bachelor,6.4,55791,0.225,0.474,0.814,0.18,0.875,Low
+CNC Operator,Manufacturing,Routine,High School,8.0,20342,0.911,0.134,0.132,0.761,0.063,High
+Financial Analyst,Finance,Non-Routine,Master,13.6,84787,0.37,0.542,0.844,0.052,0.596,Low
+Warehouse Worker,Manufacturing,Routine,High School,7.0,18947,0.882,0.219,0.099,0.956,0.047,High
+School Counselor,Education,Non-Routine,Master,3.5,76759,0.149,0.947,0.712,0.204,0.64,Low
+Editor,Media,Non-Routine,Bachelor,6.8,54330,0.146,0.423,0.747,0.121,0.791,Low
+Printing Operator,Media,Routine,High School,3.3,31012,0.5342714004554141,0.202,0.295,0.453,0.008,Medium
+Logistics Coordinator,Transportation,Non-Routine,Bachelor,5.9,46768,0.472,0.537,0.641,0.186,0.286,Low
+Investment Banker,Finance,Non-Routine,Master,10.6,103243,0.204,0.874,0.843,0.09,0.664,Low
+E-commerce Manager,Retail,Non-Routine,Bachelor,2.4,72148,0.22,0.569,0.593,0.257,0.653,Low
+Customer Svc Rep,Retail,Routine,High School,7.4,32475,0.866,0.81,0.235,0.196,0.172,High
+Data Entry Clerk,Marketing,Routine,High School,0.3,32113,0.964,0.22,0.085,0.058,0.006,High
